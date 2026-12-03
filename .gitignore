@@ -1,10 +1,15 @@
+# Dependencies and generated Next.js output.
 node_modules/
 .next/
+.next-*/
+*.tsbuildinfo
+
+# Local configuration; keep the safe example versioned.
 .env*
 !.env.example
-*.tsbuildinfo
+
+# Test reports and local tooling state.
 playwright-report/
 test-results/
 .qa/
 .npm-cache/
-.next-*/
